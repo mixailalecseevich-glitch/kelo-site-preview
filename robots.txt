@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kelo-srub.ru/sitemap.xml
